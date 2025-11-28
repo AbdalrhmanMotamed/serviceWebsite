@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>فني كهربائي وسباك محترف</title>
+    <style>
+        /* التنسيق العام */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f8f9fa;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        /* تنسيق الرأس */
+        header {
+            background: linear-gradient(135deg, #0d6efd 0%, #0a58ca 100%);
+            color: white;
+            padding: 1.5rem 0;
+            text-align: center;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+        
+        .logo {
+            font-size: 2.2rem;
+            font-weight: bold;
+            margin-bottom: 0.5rem;
+        }
+        
+        .tagline {
+            font-size: 1.2rem;
+            margin-bottom: 1rem;
+        }
+        
+        /* تنسيق المحتوى الرئيسي */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+        
+        /* تنسيق الأقسام */
+        section {
+            background: white;
+            border-radius: 10px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+        }
+        
+        h2 {
+            color: #0a58ca;
+            border-bottom: 2px solid #0d6efd;
+            padding-bottom: 0.5rem;
+            margin-top: 0;
+        }
+        
+        /* تنسيق معرض الصور */
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin-top: 1.5rem;
+        }
+        
+        .gallery-item {
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+        }
+        
+        .gallery-item:hover {
+            transform: translateY(-5px);
+        }
+        
+        .gallery-item img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            display: block;
+        }
+        
+        /* تنسيق خدمات */
+        .services {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 1.5rem;
+        }
+        
+        .service-card {
+            background: #f8f9fa;
+            border-radius: 8px;
+            padding: 1.5rem;
+            text-align: center;
+            border-left: 4px solid #0d6efd;
+        }
+        
+        .service-card h3 {
+            color: #0a58ca;
+            margin-top: 0;
+        }
+        
+        /* تنسيق ازرار التواصل */
+        .contact-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 1.5rem;
+            margin-top: 2rem;
+            flex-wrap: wrap;
+        }
+        
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 1rem 2rem;
+            border-radius: 50px;
+            font-weight: bold;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            min-width: 200px;
+        }
+        
+        .phone {
+            background: #25d366;
+            color: white;
+        }
+        
+        .whatsapp {
+            background: #128c7e;
+            color: white;
+        }
+        
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+        }
+        
+        .btn i {
+            margin-left: 0.5rem;
+            font-size: 1.2rem;
+        }
+        
+        /* تنسيق الفوتر */
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 2rem 0;
+            margin-top: 2rem;
+        }
+        
+        /* تنسيق متجاوب للهواتف */
+        @media (max-width: 768px) {
+            .gallery {
+                grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            }
+            
+            .services {
+                grid-template-columns: 1fr;
+            }
+            
+            .contact-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .btn {
+                width: 100%;
+                max-width: 300px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">محمد سيد</div>
+        <div class="tagline">خدمات كهربائية وسباكة باحترافية وجودة عالية</div>
+    </header>
+
+    <div class="container">
+        <section id="hero">
+            <h2>مرحباً بكم في موقع الفني المحترف</h2>
+            <p>أقدم لكم خدماتي في مجال الكهرباء والسباكة باحترافية عالية، مع ضمان الجودة والدقة في العمل. أضمن لكم حلولاً سريعة وفعالة لجميع المشاكل المنزلية.</p>
+            
+            <div class="contact-buttons">
+                <a href="tel:+966 56 066 4186" class="btn phone">
+                    <i>📞</i> اتصل الآن
+                </a>
+                <a href="https://wa.me/966 56 066 4186" class="btn whatsapp">
+                    <i>💬</i> واتساب
+                </a>
+            </div>
+        </section>
+
+        <section id="services">
+            <h2>خدماتنا</h2>
+            <div class="services">
+                <div class="service-card">
+                    <h3>خدمات الكهرباء</h3>
+                    <p>إصلاح الأعطال الكهربائية - تركيب وتغيير المفاتيح والأباريز - تركيب كشافات وإنارة - تصليح دوائر كهربائية معقدة</p>
+                </div>
+                <div class="service-card">
+                    <h3>خدمات السباكة</h3>
+                    <p>إصلاح تسربات المياه - تركيب وتصليح الحنفيات - تنظيف الأنابيب المسدودة - تركيب وتصليح السخانات</p>
+                </div>
+                <div class="service-card">
+                    <h3>خدمات الطوارئ</h3>
+                    <p>خدمة طوارئ 24/7 - استجابة سريعة - حلول فورية لأعطال الكهرباء والسباكة العاجلة</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="gallery">
+            <h2>معرض أعمالنا</h2>
+            <div class="gallery">
+                <div class="gallery-item">
+                    <img src="WhatsApp Image 2025-09-03 at 19.46.02_255f5ec6.jpg" alt="أعمال كهربائية">
+                </div>
+                <div class="gallery-item">
+                    <img src="WhatsApp Image 2025-09-03 at 19.46.02_f5c0d8c2.jpg" alt="أعمال سباكة">
+                </div>
+                <div class="gallery-item">
+                    <img src="download (1).jpeg" alt="تركيبات منزلية">
+                </div>
+                <div class="gallery-item">
+                    <img src="download.jpeg" alt="إصلاح أعطال">
+                </div>
+                <div class="gallery-item">
+                    <img src="WhatsApp Image 2025-09-03 at 19.46.03_d9fac09b.jpg" alt="إصلاح أعطال">
+                </div>
+                <div class="gallery-item">
+                    <img src="download (2).jpeg" alt="إصلاح أعطال">
+                </div>
+                <div class="gallery-item">
+                    <img src="download (3).jpeg" alt="إصلاح أعطال">
+                </div>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>اتصل بنا الآن</h2>
+            <p>لا تتردد في التواصل معنا للحصول على خدمات كهربائية وسباكة بجودة عالية وأسعار مناسبة. نحن متاحون على مدار الساعة لخدمتكم.</p>
+            
+            <div class="contact-buttons">
+                <a href="tel:+966 56 066 4186" class="btn phone">
+                    <i>📞</i> اتصل الآن: 966 56 066 4186
+                </a>
+                <a href="https://wa.me/966 56 066 4186" class="btn whatsapp">
+                    <i>💬</i> تواصل عبر واتساب
+                </a>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <p>© 2023 الفني المحترف - جميع الحقوق محفوظة</p>
+        <p>خدمات كهربائية وسباكة باحترافية وجودة عالية</p>
+    </footer>
+</body>
+</html>
